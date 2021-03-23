@@ -10,8 +10,12 @@ Es soll einen Außenbereich, einen Exporaum und eventuell einen Social Event-Rau
 * Außenbereich Campus Rapperswil: Kyra und Kailing
 
 ### Exporaum:
-* Hauptgebäude (Gebäude 1)
+* Hauptgebäude (Gebäude 1) - 
+* Firmen- und Projekteausstellung
+* Infodesk
 
 ### Außenbereich:
+* Skulpturen
+* Beachbar
 
 
