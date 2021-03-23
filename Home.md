@@ -18,6 +18,9 @@ Es soll einen Außenbereich, einen Exporaum und eventuell einen Social Event-Rau
 * Infodesk
 * Expo: Firmen- und Projekteausstellung
 
+### Partyraum (optional)
+* Event - jemand spielt etwas auf dem Piano, dies wird per Livestream übertragen
+
 
 ## Arbeitsteilung:
 * Exporaum: Momen
